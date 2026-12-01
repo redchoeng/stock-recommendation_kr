@@ -2024,7 +2024,7 @@
     "analyst_comment": "ROE 8.8%로 수익성 보통. 영업이익률 17.0%로 안정적. 매출 YoY +91% 고성장. MA20<MA60 역배열로 약세 흐름. RSI 46으로 매도세 우위. 하락 추세로 반등 신호 확인 전까지 관망 권장."
   },
   "251270": {
-    "score": 24,
+    "score": 27,
     "fund_score": 24,
     "tech_score": 3,
     "price": 30850,
@@ -2036,8 +2036,8 @@
     "strategy": "🔄 반등대기(BB하단)",
     "comment": "OPM:10.1%, PEG저평가(0.70), RSI:39, ⚠하락추세",
     "contrarian_adjustment": 0,
-    "trading_bonus": -3,
-    "trading_tier": "Thin",
+    "trading_bonus": 0,
+    "trading_tier": "Normal",
     "rotation_bonus": 0,
     "rotation_phase": "중립",
     "sector_name": "게임",
@@ -3036,7 +3036,7 @@
     "analyst_comment": "ROE 6.8%로 수익성 보통. MA20>MA60 정배열이나 단기 조정 구간. RSI 40으로 매도세 우위. 상승 추세 내 조정 구간으로 분할 매수 접근 권장."
   },
   "298040": {
-    "score": 58,
+    "score": 60,
     "fund_score": 46,
     "tech_score": 14,
     "price": 2007000,
@@ -3048,8 +3048,8 @@
     "strategy": "🔄 반등대기(스윙저점)",
     "comment": "ROE:25.1%, OPM:13.1%, FCF:14%, PEG저평가(0.28)",
     "contrarian_adjustment": 0,
-    "trading_bonus": 3,
-    "trading_tier": "Active",
+    "trading_bonus": 5,
+    "trading_tier": "Hot",
     "rotation_bonus": -5,
     "rotation_phase": "소외 지속",
     "sector_name": "조선",
