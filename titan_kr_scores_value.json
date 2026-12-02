@@ -1087,7 +1087,7 @@
     "debt_equity_value": 262.396,
     "beta_value": 0.809,
     "beta_score": 4,
-    "fcf_yield_value": -10.9,
+    "fcf_yield_value": null,
     "rsi_value": 42.53511251711269,
     "mfi_value": 38.12270880025276,
     "atr_value": 1079.2882721110168,
