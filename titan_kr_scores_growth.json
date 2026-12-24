@@ -1100,7 +1100,7 @@
     "analyst_comment": "ROE 3.3%로 수익성 보통. 이동평균 수렴 구간으로 방향성 탐색 중. RSI 49으로 매도세 우위. 하락 추세로 반등 신호 확인 전까지 관망 권장."
   },
   "207940": {
-    "score": 79,
+    "score": 72,
     "fund_score": 40,
     "tech_score": 34,
     "price": 1426000,
@@ -1114,8 +1114,8 @@
     "contrarian_adjustment": 0,
     "trading_bonus": 3,
     "trading_tier": "Active",
-    "rotation_bonus": 2,
-    "rotation_phase": "관심",
+    "rotation_bonus": -5,
+    "rotation_phase": "소외 지속",
     "sector_name": "바이오",
     "roe_value": 16.715,
     "opm_value": 43.622002,
@@ -1188,7 +1188,7 @@
     "analyst_comment": "ROE 7.7%로 수익성 보통. 영업이익률 32.5%의 고마진 구조. 매출 YoY +53% 고성장. MA20>MA60 정배열이나 단기 조정 구간. RSI 49으로 매도세 우위. 상승 추세 내 조정 구간으로 분할 매수 접근 권장."
   },
   "326030": {
-    "score": 57,
+    "score": 50,
     "fund_score": 45,
     "tech_score": 13,
     "price": 85500,
@@ -1202,8 +1202,8 @@
     "contrarian_adjustment": 0,
     "trading_bonus": -3,
     "trading_tier": "Thin",
-    "rotation_bonus": 2,
-    "rotation_phase": "관심",
+    "rotation_bonus": -5,
+    "rotation_phase": "소외 지속",
     "sector_name": "바이오",
     "roe_value": 43.217,
     "opm_value": 37.649,
@@ -1276,7 +1276,7 @@
     "analyst_comment": "ROE 14.9%로 양호한 수익성. MA20>MA60 정배열이나 단기 조정 구간. RSI 44으로 매도세 우위. 상승 추세 내 조정 구간으로 분할 매수 접근 권장."
   },
   "141080": {
-    "score": 5,
+    "score": -2,
     "fund_score": 0,
     "tech_score": 6,
     "price": 63800,
@@ -1290,8 +1290,8 @@
     "contrarian_adjustment": 0,
     "trading_bonus": -3,
     "trading_tier": "Thin",
-    "rotation_bonus": 2,
-    "rotation_phase": "관심",
+    "rotation_bonus": -5,
+    "rotation_phase": "소외 지속",
     "sector_name": "바이오",
     "roe_value": -31.433,
     "opm_value": -323.967,
